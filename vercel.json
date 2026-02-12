@@ -1,0 +1,22 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "regions": ["iad1"],
+  "projects": [
+    {
+      "name": "yangflow-web",
+      "path": "apps/web",
+      "domain": "d.goldenfocus.io"
+    },
+    {
+      "name": "yangflow-api",
+      "path": "apps/api",
+      "domain": "api.d.goldenfocus.io"
+    }
+  ],
+  "github": {
+    "silent": false
+  }
+}
